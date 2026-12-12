@@ -19,7 +19,7 @@ Run `AmethystLauncher-Setup-<version>.exe` and follow the steps.
 ## Requirements
 
 - Windows 10 or 11 (64-bit)
-- An internet connection for the first launch and for downloads
+- An internet connection for the first launch and for downloads ofc xD
 
 ## Support
 
